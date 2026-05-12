@@ -1,0 +1,49 @@
+{
+    "file_name": "20260414_160844_2.step",
+    "valid_before": true,
+    "valid_after": true,
+    "face_count_before": 19,
+    "face_count_after": 19,
+    "edge_count_before": 96,
+    "edge_count_after": 96,
+    "bbox_before": [
+        -1e-07,
+        -1e-07,
+        -1e-07,
+        23.970557967550004,
+        31.098184785144,
+        79.89229284017101
+    ],
+    "bbox_after": [
+        -0.3000360231834897,
+        -0.38925147257523096,
+        -1.0000000974966297,
+        0.30003602318348965,
+        0.38925147257523096,
+        1.0000000974966297
+    ],
+    "scale_factor": 0.02503370383295597,
+    "center_before": [
+        11.985278933775001,
+        15.549092342572,
+        39.94614637008551
+    ],
+    "surface_type_before": {
+        "Plane": 16,
+        "Cylinder": 3
+    },
+    "surface_type_after": {
+        "Plane": 16,
+        "Cylinder": 3
+    },
+    "curve_type_before": {
+        "Circle": 12,
+        "BSplineCurve": 4,
+        "Line": 80
+    },
+    "curve_type_after": {
+        "Circle": 12,
+        "Line": 84
+    },
+    "warning": []
+}

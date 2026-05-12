@@ -1,0 +1,11 @@
+{
+    "input_steps": "E:\\data_training\\dataset_sw21\\steps",
+    "output_dataset": "E:\\data_training\\dataset_sw22",
+    "mode": "light",
+    "total": 5,
+    "success": 5,
+    "failed": 0,
+    "failed_files": [],
+    "label_copied": 0,
+    "warnings": []
+}

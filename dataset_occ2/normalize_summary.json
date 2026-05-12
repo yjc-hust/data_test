@@ -1,0 +1,11 @@
+{
+    "input_steps": "E:\\data_training\\dataset_occ1\\steps",
+    "output_dataset": "E:\\data_training\\dataset_occ2",
+    "mode": "strong",
+    "total": 192,
+    "success": 192,
+    "failed": 0,
+    "failed_files": [],
+    "label_copied": 0,
+    "warnings": []
+}
